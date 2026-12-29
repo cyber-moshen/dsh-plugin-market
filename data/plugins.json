@@ -93,6 +93,17 @@
         "多智能体协作"
       ],
       "npm": "@nanmicoder/dsh-agent-teams"
+    },
+    {
+      "url": "https://github.com/beacon-ai-labs/dsh-explore",
+      "tags": [
+        "创意编程",
+        "互动作品",
+        "3D 场景",
+        "数据可视化",
+        "灵感库"
+      ],
+      "npm": "@beacon-ai-labs/dsh-explore"
     }
   ]
 }
